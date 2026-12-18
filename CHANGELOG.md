@@ -2,7 +2,7 @@
 
 
 
-\## \[1.0.0] - En preparation
+\## \[1.0.0] - 18/12/2026
 
 
 
@@ -10,17 +10,17 @@
 
 
 
-\- Documentation du projet avec README et CONTRIBUTING.
+\- Documentation du projet : README et CONTRIBUTING.
 
 \- Ajout d'une licence.
 
 \- Ajout du fichier .env.example.
 
-\- Ajout d'un fichier .gitignore.
+\- Ajout du fichier .gitignore.
 
-\- Creation de 13 tests automatises pour Stock et Panier.
+\- Creation de 13 tests automatises en Java.
 
-\- Documentation des tests automatises.
+\- Documentation des tests.
 
 
 
@@ -30,7 +30,13 @@
 
 \- Refus des quantites negatives et nulles dans le stock.
 
-\- Conservation du controle du stock disponible.
+\- Verification du stock disponible.
+
+\- Arrondi du montant TTC au centime.
+
+\- Application d'une TVA de 5,5 %.
+
+\- Resolution du conflit entre arrondi et nouvelle-tva.
 
 
 
@@ -56,31 +62,15 @@
 
 
 
-\### Organisation
+\### Validation
 
 
 
-\- Protection de la branche main.
+\- Compilation Java reussie.
 
-\- Creation du milestone v1.0.0.
+\- Tests du stock : 9/9.
 
-\- Suivi des taches avec les issues et le Kanban.
+\- Tests du panier : 4/4.
 
-\- Validation des modifications par Pull Request.
-
-\- Documentation de la prediction du conflit de fusion.
-
-
-
-\### Modifications restant a integrer
-
-
-
-\- Arrondi du montant TTC au centime.
-
-\- Modification du taux de TVA selon les regles metier.
-
-\- Resolution du conflit entre arrondi et nouvelle-tva.
-
-\- Validation definitive des tests automatises.
+\- Total : 13/13 tests reussis.
 
