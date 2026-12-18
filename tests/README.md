@@ -1,96 +1,44 @@
-\# Tests automatisés
+# Tests automatisés
 
-
-
-\## Objectif
-
-
-
-Vérifier automatiquement le fonctionnement des classes `Stock` et `Panier`, sans dépendance externe.
-
-
-
-\## Compilation
-
-
-
-Depuis la racine du dépôt :
-
-
+## Compilation
 
 ```bash
-
-javac -d target/test-classes src/\*.java tests/\*.java
-
+javac -d target/test-classes src/*.java tests/*.java
 ```
 
-
-
-\## Exécution des tests
-
-
-
-\### Tests du stock
-
-
+## Exécution
 
 ```bash
-
 java -cp target/test-classes StockTest
-
-```
-
-
-
-\### Tests du panier
-
-
-
-```bash
-
 java -cp target/test-classes PanierTest
-
 ```
 
+## Tests du stock
 
+- Stock initial vide.
+- Entrée valide.
+- Sortie valide.
+- Refus d'une entrée négative.
+- Refus d'une entrée nulle.
+- Refus d'une sortie négative.
+- Refus d'une sortie nulle.
+- Refus d'une sortie supérieure au stock disponible.
+- Vérification de la quantité finale.
 
-\## Tests réalisés
+## Tests du panier
 
+- Panier vide.
+- Ajout d'un produit.
+- Ajout de plusieurs produits.
+- Arrondi du montant TTC au centime.
 
+Les tests du panier utilisent une TVA de 5,5 %.
 
-\- Initialisation du stock.
+## Résultats
 
-\- Entrées et sorties de produits.
+- StockTest : 9/9.
+- PanierTest : 4/4.
+- Total : 13/13.
 
-\- Refus des quantités négatives et nulles.
-
-\- Détection d'un stock insuffisant.
-
-\- Conservation du stock après une opération invalide.
-
-\- Initialisation du panier.
-
-\- Calcul du prix TTC.
-
-\- Arrondi du prix TTC au centime.
-
-
-
-\## Résultats actuels
-
-
-
-\- Stock : 9 tests réussis sur 9.
-
-\- Panier : 3 tests réussis sur 4.
-
-\- Total : 12 tests réussis sur 13.
-
-
-
-Le test de l'arrondi échoue actuellement, car la correction n'a pas encore été intégrée.
-
-
-
-Les tests du panier devront être actualisés après la résolution des issues #7 et #8 et la validation des règles métier.
-
+Tous les tests réussissent après la résolution du conflit
+entre les branches arrondi et nouvelle-tva.

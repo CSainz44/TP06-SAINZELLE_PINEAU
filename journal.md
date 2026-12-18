@@ -43,3 +43,35 @@ une TVA de 5,5 % et un arrondi au centime.
 `return Math.round(total * 1.055 * 100) / 100.0;`
 
 Cette solution reste a confirmer aupres du commanditaire.
+
+## Résolution du conflit de fusion — 18/12/2026
+
+La fusion de main dans nouvelle-tva a provoqué un conflit
+dans le fichier src/Panier.java, comme prévu.
+
+### Analyse
+
+- La branche arrondi applique un arrondi au centime
+  avec une TVA de 20 %.
+- La branche nouvelle-tva applique une TVA de 5,5 %
+  sans arrondi.
+
+### Résolution retenue
+
+Nous avons combiné les deux modifications :
+
+    return Math.round(total * 1.055 * 100) / 100.0;
+
+Cette solution conserve le nouveau taux de TVA
+et l'arrondi du montant TTC au centime.
+
+### Vérifications
+
+- Compilation Java réussie.
+- Montant TTC de 15,50 euros HT : 16,35 euros.
+- Adaptation des tests au nouveau taux de TVA.
+- Tests du stock : 9/9.
+- Tests du panier : 4/4.
+- Total : 13/13 tests réussis.
+
+La prédiction du conflit est confirmée.
