@@ -1,0 +1,24 @@
+#Fichiers sensibles 
+
+.env
+.env.*
+
+
+#Autorisation du modèle env
+
+!.env.example
+
+
+#Fichiers compilés
+
+*.class
+target/
+
+
+#Fichiers de sauvegarde
+
+*.bak
+
+
+#Fichiers temporaires
+*.tmp
